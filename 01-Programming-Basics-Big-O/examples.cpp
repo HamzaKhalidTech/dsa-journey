@@ -22,14 +22,14 @@ int findValue(const vector<int>& values, int target) {
 void printPairs(const vector<int>& values) {
     for (size_t i = 0; i < values.size(); ++i) {
         for (size_t j = 0; j < values.size(); ++j) {
-            cout << values[i] << ", " << values[j] << '\\n';
+            cout << values[i] << ", " << values[j] << '\n';
         }
     }
 }
 
 int main() {
     vector<int> values{2, 4, 6, 8};
-    cout << firstElement(values) << '\\n';
-    cout << findValue(values, 6) << '\\n';
+    cout << firstElement(values) << '\n';
+    cout << findValue(values, 6) << '\n';
     printPairs(values);
 }
