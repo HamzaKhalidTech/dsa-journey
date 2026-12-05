@@ -1,17 +1,15 @@
 # Hashing — Notes
 
-Hash functions, collisions, hash tables, frequency maps, unordered_map, unordered_set, and choosing ordered vs unordered containers.
+Hash functions, collisions, hash tables, frequency maps, unordered_map, unordered_set, and ordered vs unordered containers.
 
-## Key concepts
-Add concise definitions, diagrams, important observations, and C++ syntax while studying.
+## Core concepts
+Add definitions, diagrams, invariants, and C++ syntax.
 
-## Patterns and techniques
-Document reusable problem-solving patterns and when to apply them.
+## Patterns
+Record reusable patterns and the situations where they apply.
 
-## Complexity
-For each algorithm, record time complexity, auxiliary space complexity, and the reason for both.
+## Complexity analysis
+Document time and auxiliary-space complexity for operations and algorithms.
 
 ## Common mistakes
-- Write down edge cases you missed.
-- Record bugs and how you corrected them.
-- Note assumptions that were incorrect.
+Record edge cases, bugs, and lessons learned.
