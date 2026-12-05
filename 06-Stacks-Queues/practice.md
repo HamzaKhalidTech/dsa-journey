@@ -1,13 +1,10 @@
 # Stacks + Queues — Practice
 
-Work through these exercises after studying the concepts. Write your own solution before looking up hints.
-
-## Practice checklist
 - [ ] Implement stack and queue operations
-- [ ] Validate parentheses
-- [ ] Find next greater element
-- [ ] Implement queue using stacks
-- [ ] Solve sliding window maximum
+- [ ] validate parentheses
+- [ ] find next greater element
+- [ ] implement queue using stacks
+- [ ] solve sliding-window maximum.
 
 ## Problem log
 | Problem | Platform / Link | Difficulty | Pattern | Solved? |
@@ -15,6 +12,6 @@ Work through these exercises after studying the concepts. Write your own solutio
 | | | | | |
 
 ## Review
-- What concept was difficult?
-- What edge case did you miss?
-- What is the time and space complexity of your solution?
+- What was difficult?
+- Which edge case did you miss?
+- What are the time and space complexities?
